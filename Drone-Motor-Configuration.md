@@ -1,0 +1,1 @@
+![](https://github.com/DevSidus/Wiki_Documents/blob/master/Drone_Motor_Configuration.png)
