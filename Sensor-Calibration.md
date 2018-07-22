@@ -5,6 +5,8 @@ This section shows how to calibrate onboard IMU sensors (accelerometer and gyro)
 
 ## Getting Started
 * The development environment should be installed as defined in [project repo](https://github.com/DevSidus/Sidus_Github).
+* Connect the USB cable of the Sigma Autopilot Board (FCB).
+* Put FCB on a flat surface and powered it up for a few minutes before the following steps.
 
 ## Steps
 * Download the [IMU calibration code](https://github.com/DevSidus/Wiki_Documents/blob/master/Sensor_Calibration/IMU_Zero_esp32_mpu6050.zip).
