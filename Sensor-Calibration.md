@@ -1,0 +1,1 @@
+This page shows hot to calibrate onboard IMU sensors (accelerometer and gyro) and compass.
