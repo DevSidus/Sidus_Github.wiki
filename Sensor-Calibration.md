@@ -1,9 +1,12 @@
-# Sensor Calibration
 This page shows how to calibrate onboard IMU sensors (accelerometer and gyro) and compass.
 
-## Steps for IMU Calibration
+# IMU Calibration
+This section shows how to calibrate onboard IMU sensors (accelerometer and gyro).
+
+## Getting Started
 * The development environment should be installed as defined in [project repo](https://github.com/DevSidus/Sidus_Github).
 
+## Steps
 * Download the [IMU calibration code](https://github.com/DevSidus/Wiki_Documents/blob/master/Sensor_Calibration/IMU_Zero_esp32_mpu6050.zip).
 
 * Open the .ino file with Arduino IDE.
