@@ -8,11 +8,11 @@ This page shows hot to calibrate onboard IMU sensors (accelerometer and gyro) an
 
 * Open the .ino file with Arduino IDE.
 
-* Select board as "ESP32 Dev Module" and select COM port
+* Select board as "ESP32 Dev Module" and select COM port.
 
 * Upload the code to the FCB.
 
-* Open Serial Monitor
+* Open Serial Monitor.
 
 * Wait a few minutes until the program indicate a "----- done -----" line.
 
