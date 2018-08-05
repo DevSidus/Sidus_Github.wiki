@@ -4,6 +4,7 @@ This page shows how to calibrate ESC.
 This section shows how to calibrate ESC.
 
 ## Getting Started
+* Remove all the propellers.
 * Disconnect the power and signal cables of the ESC.
 
 ## Steps
