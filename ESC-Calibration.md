@@ -10,8 +10,8 @@ This section shows how to calibrate ESC.
 
 ## Steps
 * Put the FCB into ESC calibration mode:
-  * Move left joystick stick (throttle&yaw) to bottom-left position
-  * Move right joystick stick (roll&pitch) to top-right position
+  * Move left joystick (throttle&yaw) to bottom-left position
+  * Move right joystick (roll&pitch) to top-right position
 * Give full throttle from the left joystick stick (throttle&yaw) - Don't worry, ESC cables are disconnected!
 * Connect the power cable of the ESC first and then connect the signal cable of the ESC (try to connect signal cable rapidly) - Don't worry, propellers are removed!
 * Listen the sound of ESC, after it stops beeping, Give zero throttle from the left joystick stick (throttle&yaw)
