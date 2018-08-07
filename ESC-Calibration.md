@@ -10,8 +10,8 @@ This section shows how to calibrate ESC.
 
 ## Steps
 * Put the FCB into ESC calibration mode:
-** Left joystick - Bottom Left
-** Right joystick - Top Right
+  * Left joystick - Bottom Left
+  * Right joystick - Top Right
 * Full Throttle
 * Connect the power and signal cables of the ESC.
 * Zero Throttle
