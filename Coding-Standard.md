@@ -149,9 +149,6 @@ Place the open brace on the line preceding the code block; place the close brace
 class My_Class {
     ...
 };
-namespace AP_HAL {
-    ...
-}
 for (int i = 0; i < 10; i++) {
     ...
 }
