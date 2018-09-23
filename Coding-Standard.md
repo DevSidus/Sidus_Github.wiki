@@ -2,7 +2,7 @@ In order to improve the readability of the Sigma Autopilot code, please use the 
 
 # Names
 ## Variable and function names
-Variables and function names are lower case with words separated by an underscore.
+Variable and function names are lower case with words separated by an underscore.
 ### Right:
 ```
 float yaw_angle;
