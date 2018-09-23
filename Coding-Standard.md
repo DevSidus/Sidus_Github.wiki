@@ -120,3 +120,46 @@ else {
     your_function();
 }
 ```
+
+
+
+# Braces
+## Control statements
+Control statements (if, while, do, else) should always use braces around the statements.
+### Right:
+```
+if (condition) {
+    foo();
+} else {
+    bar();
+}
+```
+### Wrong:
+```
+if (condition)
+    foo();
+else
+    bar();
+```
+
+## Other braces
+Place the open brace on the line preceding the code block; place the close brace on its own line.
+### Right:
+```
+class My_Class {
+    ...
+};
+namespace AP_HAL {
+    ...
+}
+for (int i = 0; i < 10; i++) {
+    ...
+}
+```
+### Wrong:
+```
+class My_Class
+{
+    ...
+};
+```
