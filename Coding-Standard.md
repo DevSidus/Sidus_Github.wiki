@@ -1,4 +1,4 @@
-In order to improve the readability of the SigmaPilot code, please use the following styles.
+In order to improve the readability of the Sigma Autopilot code, please use the following styles.
 
 # Names
 ## Variable and function names
