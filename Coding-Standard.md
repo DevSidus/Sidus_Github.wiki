@@ -86,7 +86,7 @@ my_function(n, 10 );
 
 # Line breaks
 ## Single statements
-Each statement should get its own line except in method implementations in header files which may (or may not be) on a single lines.
+Each statement should get its own line.
 ### Right:
 ```
 x++;
