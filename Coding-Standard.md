@@ -5,9 +5,9 @@ Variables and function names are lower case with words separated by an underscor
 
 ### Right:
 ```
-estimated_position
+yaw_angle
 ```
 ### Wrong:
 ```
-EstimatedPosition
+YawAngle
 ```
