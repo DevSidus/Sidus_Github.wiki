@@ -65,3 +65,19 @@ if (condition){
     my_function();
 }
 ```
+
+
+
+## Function calls
+Do not place spaces between a function and its parentheses, or between a parenthesis and its content.
+### Right:
+```
+my_function(n, 10);
+```
+### Wrong:
+```
+my_function(n, 10);
+```
+```
+my_function(n, 10 );
+```
