@@ -5,11 +5,13 @@ In order to improve the readability of the SigmaPilot code, please use the follo
 Variables and function names are lower case with words separated by an underscore.
 ### Right:
 ```
-yaw_angle
+float yaw_angle;
+int my_function(int);
 ```
 ### Wrong:
 ```
-YawAngle
+float YawAngle;
+int My_Function(int);
 ```
 
 ## Class names
