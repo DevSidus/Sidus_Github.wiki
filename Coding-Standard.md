@@ -129,17 +129,17 @@ Control statements (if, while, do, else) should always use braces around the sta
 ### Right:
 ```
 if (condition) {
-    foo();
+    my_function();
 } else {
-    bar();
+    your_function();
 }
 ```
 ### Wrong:
 ```
 if (condition)
-    foo();
+    my_function();
 else
-    bar();
+    your_function();
 ```
 
 ## Other braces
