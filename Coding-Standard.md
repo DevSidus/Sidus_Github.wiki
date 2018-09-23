@@ -255,3 +255,16 @@ for (int i = 0; i < 10; i++)
     ...
 }
 ```
+
+
+
+# Header File Rules
+In order to allow header files to include other header files, all header files will be protected by adding a:
+```
+#ifndef __HEADER_FILE_NAME_H 
+#define __HEADER_FILE_NAME_H 
+
+   Header File Goes Here  
+
+#endif  // __HEADER_FILE_NAME_H
+```
