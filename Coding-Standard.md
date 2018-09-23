@@ -76,7 +76,7 @@ my_function(n, 10);
 ```
 ### Wrong:
 ```
-my_function(n, 10);
+my_function (n, 10);
 ```
 ```
 my_function(n, 10 );
