@@ -44,6 +44,7 @@ private:
 
 
 # Indentation
+## Spaces
 Indent using 4 spaces everywhere. Do not use tabs.
 ### Right:
 ```
@@ -57,6 +58,43 @@ int my_function()
 int my_function()
 {
   return 0;
+}
+```
+
+## Case statements
+The case label indentation is acceptable either when lined up with the switch or indented once.
+
+### Right:
+```
+switch (condition) {
+    case foo_cond:
+        foo();
+        break;
+    case bar_cond:
+        bar();
+        break;
+}
+```
+### Right:
+```
+switch (condition) {
+case foo_cond:
+    foo();
+    break;
+case bar_cond:
+    bar();
+    break;
+}
+```
+### Wrong:
+```
+switch (condition) {
+case foo_cond:
+    foo();
+break;
+case bar_cond:
+    bar();
+break;
 }
 ```
 
