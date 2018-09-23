@@ -92,13 +92,13 @@ Each statement should get its own line.
 x++;
 y++;
 if (condition) {
-    foo();
+    my_function();
 }
 ```
 ### Wrong:
 ```
 x++; y++;
-if (condition) foo();
+if (condition) my_function();
 ```
 
 ## Else statement
@@ -106,17 +106,17 @@ An else statement should go on the same line as a preceding close brace.
 ### Right:
 ```
 if (condition) {
-    foo();
+    my_function();
 } else {
-    bar();
+    your_function();
 }
 ```
 ### Wrong:
 ```
 if (condition) {
-    foo();
+    my_function();
 }
 else {
-    bar();
+    your_function();
 }
 ```
