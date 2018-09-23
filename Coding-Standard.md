@@ -15,14 +15,14 @@ YawAngle
 Indent using 4 spaces everywhere. Do not use tabs.
 ### Right:
 ```
-int foo()
+int my_function()
 {
     return 0;
 }
 ```
 ### Wrong:
 ```
-int foo()
+int my_function()
 {
   return 0;
 }
