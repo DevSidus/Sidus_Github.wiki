@@ -5,12 +5,12 @@ In order to improve the readability of the Sigma Autopilot code, please use the 
 Variable and function names are lower case with words separated by an underscore.
 ### Right:
 ```
-float yaw_angle;
+float my_variable;
 int my_function(int);
 ```
 ### Wrong:
 ```
-float YawAngle;
+float MyVariable;
 int My_Function(int);
 ```
 
