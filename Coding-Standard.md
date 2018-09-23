@@ -67,33 +67,33 @@ The case label indentation is acceptable either when lined up with the switch or
 ### Right:
 ```
 switch (condition) {
-    case foo_cond:
-        foo();
+    case my_condition:
+        my_function();
         break;
-    case bar_cond:
-        bar();
+    case your_condition:
+        your_function();
         break;
 }
 ```
 ### Right:
 ```
 switch (condition) {
-case foo_cond:
-    foo();
+case my_condition:
+    my_function();
     break;
-case bar_cond:
-    bar();
+case your_condition:
+    your_function();
     break;
 }
 ```
 ### Wrong:
 ```
 switch (condition) {
-case foo_cond:
-    foo();
+case my_condition:
+    my_function();
 break;
-case bar_cond:
-    bar();
+case your_condition:
+    your_function();
 break;
 }
 ```
