@@ -51,17 +51,17 @@ Place spaces between control statements and their parentheses.
 ### Right:
 ```
 if (condition) {
-    foo();
+    my_function();
 }
 ```
 ### Wrong:
 ```
 if(condition) {
-    foo();
+    my_function();
 }
 ```
 ```
 if (condition){
-    foo();
+    my_function();
 }
 ```
