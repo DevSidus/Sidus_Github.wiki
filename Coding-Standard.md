@@ -67,6 +67,7 @@ private:
 ```
 
 
+
 # Indentation
 ## Spaces
 Indent using 4 spaces everywhere. Do not use tabs.
@@ -87,7 +88,6 @@ int my_function()
 
 ## Case statements
 The case label indentation is acceptable either when lined up with the switch or indented once.
-
 ### Right:
 ```
 switch (condition) {
@@ -99,7 +99,6 @@ switch (condition) {
         break;
 }
 ```
-### Right:
 ```
 switch (condition) {
 case my_condition:
