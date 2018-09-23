@@ -81,3 +81,42 @@ my_function (n, 10);
 ```
 my_function(n, 10 );
 ```
+
+
+
+# Line breaks
+## Single statements
+Each statement should get its own line except in method implementations in header files which may (or may not be) on a single lines.
+### Right:
+```
+x++;
+y++;
+if (condition) {
+    foo();
+}
+```
+### Wrong:
+```
+x++; y++;
+if (condition) foo();
+```
+
+## Else statement
+An else statement should go on the same line as a preceding close brace.
+### Right:
+```
+if (condition) {
+    foo();
+} else {
+    bar();
+}
+```
+### Wrong:
+```
+if (condition) {
+    foo();
+}
+else {
+    bar();
+}
+```
