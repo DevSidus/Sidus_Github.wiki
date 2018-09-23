@@ -1,4 +1,4 @@
-In order to improve the readability of the Sigma Autopilot code, please use the following styles. This coding standard is based on the Ardupilot coding style guide and modified according to the Sigma Autopilot needs.
+In order to improve the readability of the Sigma Autopilot code, please use the following coding standard. This coding standard is based on the Ardupilot coding style guide and modified according to the Sigma Autopilot needs.
 
 # Names
 ## Variable and function names
