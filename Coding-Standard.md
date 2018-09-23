@@ -33,3 +33,13 @@ int my_function()
 
 
 # Spacing
+## Unary operators
+Do not place spaces around unary operators.
+### Right:
+```
+i++;
+```
+### Wrong:
+```
+i ++ ;
+```
