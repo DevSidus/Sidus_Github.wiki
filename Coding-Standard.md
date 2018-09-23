@@ -14,6 +14,30 @@ float MyVariable;
 int My_Function(int);
 ```
 
+Functions that return a single physical value or variables that represent a physical value should be suffixed by the physical unit.
+### Right:
+```
+uint16 get_angle_rad() { ... };
+float distance_m;
+```
+### Wrong:
+```
+uint16 get_angle() { ... };
+float distance;
+```
+
+Functions or variables that represent a value relative to a frame should be suffixed with the frame first, then with the physical unit (if any).
+### Right:
+```
+uint16 get_distance_ned_cm() { ... };
+float position_neu_mm;
+```
+### Wrong:
+```
+uint16 get_distance() { ... };
+float position;
+```
+
 ## Class names
 Class names should capitalise each word and separate them using underscores.
 ### Right:
