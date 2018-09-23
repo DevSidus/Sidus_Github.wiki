@@ -43,3 +43,25 @@ i++;
 ```
 i ++ ;
 ```
+
+
+
+## Control statements
+Place spaces between control statements and their parentheses.
+### Right:
+```
+if (condition) {
+    foo();
+}
+```
+### Wrong:
+```
+if(condition) {
+    foo();
+}
+```
+```
+if (condition){
+    foo();
+}
+```
