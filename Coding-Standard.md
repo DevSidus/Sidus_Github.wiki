@@ -258,7 +258,7 @@ for (int i = 0; i < 10; i++)
 
 
 
-# Header File Rules
+# Header file rules
 In order to allow header files to include other header files, all header files will be protected by adding a:
 ```
 #ifndef __HEADER_FILE_NAME_H 
