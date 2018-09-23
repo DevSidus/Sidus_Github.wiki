@@ -1,6 +1,7 @@
 In order to improve the readability of the SigmaPilot code, please use the following styles.
 
-# Case
+# Names
+## Variable and function names
 Variables and function names are lower case with words separated by an underscore.
 ### Right:
 ```
@@ -11,6 +12,33 @@ yaw_angle
 YawAngle
 ```
 
+## Class names
+Class names should capitalise each word and separate them using underscores.
+### Right:
+```
+class My_Class { };
+```
+### Wrong:
+```
+class my_class { };
+```
+
+## Private members
+Private members in classes should be prefixed with an underscore:
+### Right:
+```
+class My_Class {
+private:
+    int _field;
+};
+```
+### Wrong:
+```
+class My_Class {
+private:
+    int field;
+};
+```
 
 
 # Indentation
