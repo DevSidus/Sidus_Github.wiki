@@ -1,0 +1,1 @@
+The following figure shows the necessary pin information to connect FCB and ESC.
